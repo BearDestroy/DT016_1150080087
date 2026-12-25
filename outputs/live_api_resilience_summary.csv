@@ -1,0 +1,4 @@
+mode_key,mode_label,Q_min_w1_mean,Q_min_w1_std,Q_min_w2_mean,Q_min_w2_std,R_w1_mean,R_w2_mean,R_tot_mean,R_tot_std,Delta_R_mean,Mean_ms_mean,P95_ms_mean,FPR_mean,MTTD_s_mean,MTTR_w1_mean,MTTR_w2_mean
+no_defense,Before AI: No Defense,40.78,9.62,43.75,23.39,93.22,91.96,92.67,1.19,-1.25,186.18,476.07,0.0,,0.0,0.0
+static_rate_limit,Before AI: Static Rate-Limit,53.73,9.77,71.21,9.34,80.34,95.89,87.14,1.21,15.55,116.03,400.97,14.69,1.45,0.0,0.0
+ai_cube_4phase,With AI: Random Forest + Cube 4-Phase,76.58,29.28,96.73,0.14,97.27,99.53,98.25,1.78,2.27,135.1,299.5,0.21,9.04,0.0,0.0

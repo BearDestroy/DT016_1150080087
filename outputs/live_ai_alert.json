@@ -1,0 +1,38 @@
+{
+  "cube_cell": "Adapt - System - Technical",
+  "quarantined_vectors": 73,
+  "tau_star_updated": 0.5,
+  "learned_first_chunk_ms": 85.0,
+  "top_5_features": [
+    {
+      "feature": "req_rate",
+      "importance": 0.259,
+      "quarantine_mean": 2.95,
+      "benign_mean": 5.14
+    },
+    {
+      "feature": "slow_ratio",
+      "importance": 0.2444,
+      "quarantine_mean": 0.97,
+      "benign_mean": 0.0
+    },
+    {
+      "feature": "iat_mean_ms",
+      "importance": 0.2243,
+      "quarantine_mean": 387.64,
+      "benign_mean": 417.39
+    },
+    {
+      "feature": "concurrent_open",
+      "importance": 0.1539,
+      "quarantine_mean": 1.15,
+      "benign_mean": 0.71
+    },
+    {
+      "feature": "iat_std_ms",
+      "importance": 0.0564,
+      "quarantine_mean": 75.17,
+      "benign_mean": 57.54
+    }
+  ]
+}

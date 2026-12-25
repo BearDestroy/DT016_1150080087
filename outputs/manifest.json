@@ -1,0 +1,48 @@
+{
+  "generated_at_utc": "2026-12-14T16:14:33.333259+00:00",
+  "python": "3.12.0",
+  "platform": "Windows-11-10.0.22621-SP0",
+  "libraries": {
+    "fastapi": "0.166.0",
+    "uvicorn": "0.54.0",
+    "aiohttp": "3.13.3",
+    "scikit_learn": "1.9.1",
+    "numpy": "2.4.3"
+  },
+  "experiment_config": {
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "backend_max_workers": 6,
+    "backend_max_waiting": 30,
+    "backend_service_ms": 38.0,
+    "sla_ms": 500.0,
+    "trial_duration_s": 20.0,
+    "static_rate_limit_rps": 6.5,
+    "cic2017_calibration": {
+      "BENIGN": {
+        "count": 439683,
+        "median_duration_ms": 31.05,
+        "median_packets_per_sec": 101.0,
+        "median_bytes_per_sec": 5390.14,
+        "median_iat_ms": 12.46
+      },
+      "DoS_Hulk": {
+        "count": 230124,
+        "median_duration_ms": 84944.33,
+        "median_packets_per_sec": 0.16,
+        "median_bytes_per_sec": 121.17,
+        "median_iat_ms": 6602.75
+      },
+      "SlowHTTP": {
+        "count": 11295,
+        "median_duration_ms": 63120.09,
+        "median_packets_per_sec": 0.16,
+        "median_bytes_per_sec": 0.16,
+        "median_iat_ms": 7346.32
+      }
+    }
+  }
+}

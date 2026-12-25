@@ -1,0 +1,23 @@
+{
+  "BENIGN": {
+    "count": 439683,
+    "median_duration_ms": 31.05,
+    "median_packets_per_sec": 101.0,
+    "median_bytes_per_sec": 5390.14,
+    "median_iat_ms": 12.46
+  },
+  "DoS_Hulk": {
+    "count": 230124,
+    "median_duration_ms": 84944.33,
+    "median_packets_per_sec": 0.16,
+    "median_bytes_per_sec": 121.17,
+    "median_iat_ms": 6602.75
+  },
+  "SlowHTTP": {
+    "count": 11295,
+    "median_duration_ms": 63120.09,
+    "median_packets_per_sec": 0.16,
+    "median_bytes_per_sec": 0.16,
+    "median_iat_ms": 7346.32
+  }
+}

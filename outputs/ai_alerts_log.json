@@ -1,0 +1,84 @@
+{
+  "CSE-CIC-IDS2018": {
+    "dataset": "CSE-CIC-IDS2018",
+    "wave": "Wave 1 (Cross-Dataset)",
+    "cube_cell": "Adapt - System - Technical",
+    "flagged_flows": 5433,
+    "total_flows": 17637,
+    "flagged_ratio": 0.308,
+    "threshold_used": 0.22,
+    "top_5_features": [
+      {
+        "feature": "Bwd Packets/s",
+        "importance": 0.0892,
+        "flagged_mean": 1483.69,
+        "benign_2017_mean": 3187.16
+      },
+      {
+        "feature": "Bwd Packet Length Min",
+        "importance": 0.0821,
+        "flagged_mean": 0.0,
+        "benign_2017_mean": 44.6
+      },
+      {
+        "feature": "Bwd Packet Length Std",
+        "importance": 0.0721,
+        "flagged_mean": 97.42,
+        "benign_2017_mean": 126.63
+      },
+      {
+        "feature": "Fwd IAT Max",
+        "importance": 0.0399,
+        "flagged_mean": 37629648.0,
+        "benign_2017_mean": 9153345.0
+      },
+      {
+        "feature": "Avg Bwd Segment Size",
+        "importance": 0.037,
+        "flagged_mean": 51.88,
+        "benign_2017_mean": 156.29
+      }
+    ]
+  },
+  "CIC-DDoS2019": {
+    "dataset": "CIC-DDoS2019",
+    "wave": "Wave 1 (Cross-Dataset)",
+    "cube_cell": "Adapt - System - Technical",
+    "flagged_flows": 2376,
+    "total_flows": 7314,
+    "flagged_ratio": 0.3249,
+    "threshold_used": 0.22,
+    "top_5_features": [
+      {
+        "feature": "Bwd Packets/s",
+        "importance": 0.0892,
+        "flagged_mean": 420.13,
+        "benign_2017_mean": 3187.16
+      },
+      {
+        "feature": "Bwd Packet Length Min",
+        "importance": 0.0821,
+        "flagged_mean": 3.29,
+        "benign_2017_mean": 44.6
+      },
+      {
+        "feature": "Bwd Packet Length Std",
+        "importance": 0.0721,
+        "flagged_mean": 5.89,
+        "benign_2017_mean": 126.63
+      },
+      {
+        "feature": "Fwd IAT Max",
+        "importance": 0.0399,
+        "flagged_mean": 17698660.0,
+        "benign_2017_mean": 9153345.0
+      },
+      {
+        "feature": "Avg Bwd Segment Size",
+        "importance": 0.037,
+        "flagged_mean": 11.79,
+        "benign_2017_mean": 156.29
+      }
+    ]
+  }
+}

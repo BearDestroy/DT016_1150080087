@@ -1,0 +1,1124 @@
+{
+  "no_defense": {
+    "runs": [
+      {
+        "mode": "no_defense",
+        "seed": 11,
+        "total_benign_requests": 589,
+        "total_attack_requests": 446,
+        "q_series": [
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          40.0,
+          94.44,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          75.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0
+        ],
+        "p95_series": [
+          53.0,
+          62.35,
+          62.0,
+          63.0,
+          672.0,
+          413.55,
+          343.0,
+          306.4,
+          345.6,
+          343.0,
+          99.6,
+          79.0,
+          68.25,
+          705.35,
+          375.0,
+          323.2,
+          324.5,
+          363.0,
+          321.0,
+          62.0
+        ],
+        "summary": {
+          "Q_min_wave1_pct": 40.0,
+          "Q_min_wave2_pct": 75.0,
+          "Mean_latency_ms": 183.82,
+          "P95_latency_ms": 428.2,
+          "False_block_fpr_pct": 0.0,
+          "MTTD_s": null,
+          "MTTR_wave1_s": 0,
+          "MTTR_wave2_s": 0,
+          "R_wave1_pct": 92.72,
+          "R_wave2_pct": 96.43,
+          "R_total_pct": 94.34,
+          "Delta_R_pct": 3.71
+        },
+        "ai_alert": {}
+      },
+      {
+        "mode": "no_defense",
+        "seed": 22,
+        "total_benign_requests": 586,
+        "total_attack_requests": 450,
+        "q_series": [
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          29.41,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          37.5,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0
+        ],
+        "p95_series": [
+          63.0,
+          78.0,
+          62.0,
+          63.0,
+          696.4,
+          394.2,
+          359.0,
+          312.0,
+          344.0,
+          318.7,
+          78.8,
+          78.0,
+          78.0,
+          664.0,
+          439.5,
+          406.0,
+          359.0,
+          328.0,
+          250.0,
+          79.0
+        ],
+        "summary": {
+          "Q_min_wave1_pct": 29.41,
+          "Q_min_wave2_pct": 37.5,
+          "Mean_latency_ms": 189.74,
+          "P95_latency_ms": 500.0,
+          "False_block_fpr_pct": 0.0,
+          "MTTD_s": null,
+          "MTTR_wave1_s": 0,
+          "MTTR_wave2_s": 0,
+          "R_wave1_pct": 92.16,
+          "R_wave2_pct": 91.07,
+          "R_total_pct": 91.68,
+          "Delta_R_pct": -1.09
+        },
+        "ai_alert": {}
+      },
+      {
+        "mode": "no_defense",
+        "seed": 33,
+        "total_benign_requests": 591,
+        "total_attack_requests": 456,
+        "q_series": [
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          52.94,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          18.75,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0
+        ],
+        "p95_series": [
+          78.0,
+          47.0,
+          54.5,
+          62.0,
+          653.4,
+          394.5,
+          328.0,
+          317.0,
+          375.0,
+          250.0,
+          62.75,
+          78.0,
+          63.0,
+          719.0,
+          438.0,
+          336.0,
+          347.75,
+          344.0,
+          241.75,
+          62.0
+        ],
+        "summary": {
+          "Q_min_wave1_pct": 52.94,
+          "Q_min_wave2_pct": 18.75,
+          "Mean_latency_ms": 184.97,
+          "P95_latency_ms": 500.0,
+          "False_block_fpr_pct": 0.0,
+          "MTTD_s": null,
+          "MTTR_wave1_s": 0,
+          "MTTR_wave2_s": 0,
+          "R_wave1_pct": 94.77,
+          "R_wave2_pct": 88.39,
+          "R_total_pct": 91.98,
+          "Delta_R_pct": -6.38
+        },
+        "ai_alert": {}
+      }
+    ],
+    "q_mean": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      40.78,
+      98.15,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      43.75,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "q_std": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      9.62,
+      2.62,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      23.39,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "p95_mean": [
+      64.67,
+      62.45,
+      59.5,
+      62.67,
+      673.93,
+      400.75,
+      343.33,
+      311.8,
+      354.87,
+      303.9,
+      80.38,
+      78.33,
+      69.75,
+      696.12,
+      417.5,
+      355.07,
+      343.75,
+      345.0,
+      270.92,
+      67.67
+    ],
+    "p95_std": [
+      10.27,
+      12.66,
+      3.54,
+      0.47,
+      17.61,
+      9.05,
+      12.66,
+      4.33,
+      14.25,
+      39.38,
+      15.09,
+      0.47,
+      6.21,
+      23.38,
+      30.06,
+      36.39,
+      14.37,
+      14.31,
+      35.57,
+      8.01
+    ],
+    "summary": {
+      "Q_min_wave1_pct": {
+        "mean": 40.78,
+        "std": 9.62
+      },
+      "Q_min_wave2_pct": {
+        "mean": 43.75,
+        "std": 23.39
+      },
+      "Mean_latency_ms": {
+        "mean": 186.18,
+        "std": 2.56
+      },
+      "P95_latency_ms": {
+        "mean": 476.07,
+        "std": 33.85
+      },
+      "False_block_fpr_pct": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "MTTD_s": {
+        "mean": null,
+        "std": null
+      },
+      "MTTR_wave1_s": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "MTTR_wave2_s": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "R_wave1_pct": {
+        "mean": 93.22,
+        "std": 1.12
+      },
+      "R_wave2_pct": {
+        "mean": 91.96,
+        "std": 3.34
+      },
+      "R_total_pct": {
+        "mean": 92.67,
+        "std": 1.19
+      },
+      "Delta_R_pct": {
+        "mean": -1.25,
+        "std": 4.12
+      }
+    }
+  },
+  "static_rate_limit": {
+    "runs": [
+      {
+        "mode": "static_rate_limit",
+        "seed": 11,
+        "total_benign_requests": 662,
+        "total_attack_requests": 1688,
+        "q_series": [
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          55.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          96.77,
+          23.08,
+          50.0,
+          72.73,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0
+        ],
+        "p95_series": [
+          47.0,
+          47.0,
+          47.0,
+          78.0,
+          657.6,
+          384.45,
+          234.5,
+          203.0,
+          203.7,
+          172.0,
+          63.0,
+          54.5,
+          59.75,
+          607.45,
+          390.0,
+          257.2,
+          266.0,
+          281.0,
+          190.8,
+          78.0
+        ],
+        "summary": {
+          "Q_min_wave1_pct": 55.0,
+          "Q_min_wave2_pct": 72.73,
+          "Mean_latency_ms": 114.44,
+          "P95_latency_ms": 390.55,
+          "False_block_fpr_pct": 14.2,
+          "MTTD_s": 1.61,
+          "MTTR_wave1_s": 0,
+          "MTTR_wave2_s": 0,
+          "R_wave1_pct": 80.54,
+          "R_wave2_pct": 96.1,
+          "R_total_pct": 87.35,
+          "Delta_R_pct": 15.57
+        },
+        "ai_alert": {}
+      },
+      {
+        "mode": "static_rate_limit",
+        "seed": 22,
+        "total_benign_requests": 663,
+        "total_attack_requests": 1602,
+        "q_series": [
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          41.18,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          95.31,
+          16.83,
+          56.76,
+          59.09,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0
+        ],
+        "p95_series": [
+          47.0,
+          63.0,
+          78.0,
+          63.0,
+          669.4,
+          394.75,
+          235.0,
+          203.0,
+          235.0,
+          219.0,
+          94.0,
+          47.0,
+          62.0,
+          656.0,
+          375.0,
+          211.8,
+          199.25,
+          183.25,
+          185.95,
+          53.75
+        ],
+        "summary": {
+          "Q_min_wave1_pct": 41.18,
+          "Q_min_wave2_pct": 59.09,
+          "Mean_latency_ms": 117.11,
+          "P95_latency_ms": 390.35,
+          "False_block_fpr_pct": 15.54,
+          "MTTD_s": 1.59,
+          "MTTR_wave1_s": 0,
+          "MTTR_wave2_s": 0,
+          "R_wave1_pct": 78.9,
+          "R_wave2_pct": 94.16,
+          "R_total_pct": 85.57,
+          "Delta_R_pct": 15.26
+        },
+        "ai_alert": {}
+      },
+      {
+        "mode": "static_rate_limit",
+        "seed": 33,
+        "total_benign_requests": 656,
+        "total_attack_requests": 1726,
+        "q_series": [
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          65.0,
+          93.75,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          95.0,
+          23.23,
+          57.14,
+          81.82,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0
+        ],
+        "p95_series": [
+          47.0,
+          62.0,
+          47.0,
+          47.0,
+          626.6,
+          484.25,
+          241.2,
+          292.35,
+          228.0,
+          181.0,
+          63.0,
+          47.0,
+          47.0,
+          655.25,
+          327.75,
+          287.0,
+          297.0,
+          199.6,
+          125.0,
+          47.0
+        ],
+        "summary": {
+          "Q_min_wave1_pct": 65.0,
+          "Q_min_wave2_pct": 81.82,
+          "Mean_latency_ms": 116.55,
+          "P95_latency_ms": 422.0,
+          "False_block_fpr_pct": 14.33,
+          "MTTD_s": 1.16,
+          "MTTR_wave1_s": 0,
+          "MTTR_wave2_s": 0,
+          "R_wave1_pct": 81.57,
+          "R_wave2_pct": 97.4,
+          "R_total_pct": 88.5,
+          "Delta_R_pct": 15.83
+        },
+        "ai_alert": {}
+      }
+    ],
+    "q_mean": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      53.73,
+      97.92,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      95.69,
+      21.05,
+      54.63,
+      71.21,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "q_std": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      9.77,
+      2.95,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.77,
+      2.98,
+      3.28,
+      9.34,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "p95_mean": [
+      47.0,
+      57.33,
+      57.33,
+      62.67,
+      651.2,
+      421.15,
+      236.9,
+      232.78,
+      222.23,
+      190.67,
+      73.33,
+      49.5,
+      56.25,
+      639.57,
+      364.25,
+      252.0,
+      254.08,
+      221.28,
+      167.25,
+      59.58
+    ],
+    "p95_std": [
+      0.0,
+      7.32,
+      14.61,
+      12.66,
+      18.05,
+      44.82,
+      3.05,
+      42.12,
+      13.41,
+      20.37,
+      14.61,
+      3.54,
+      6.6,
+      22.71,
+      26.53,
+      30.92,
+      40.79,
+      42.75,
+      29.94,
+      13.31
+    ],
+    "summary": {
+      "Q_min_wave1_pct": {
+        "mean": 53.73,
+        "std": 9.77
+      },
+      "Q_min_wave2_pct": {
+        "mean": 71.21,
+        "std": 9.34
+      },
+      "Mean_latency_ms": {
+        "mean": 116.03,
+        "std": 1.15
+      },
+      "P95_latency_ms": {
+        "mean": 400.97,
+        "std": 14.87
+      },
+      "False_block_fpr_pct": {
+        "mean": 14.69,
+        "std": 0.6
+      },
+      "MTTD_s": {
+        "mean": 1.45,
+        "std": 0.21
+      },
+      "MTTR_wave1_s": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "MTTR_wave2_s": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "R_wave1_pct": {
+        "mean": 80.34,
+        "std": 1.1
+      },
+      "R_wave2_pct": {
+        "mean": 95.89,
+        "std": 1.33
+      },
+      "R_total_pct": {
+        "mean": 87.14,
+        "std": 1.21
+      },
+      "Delta_R_pct": {
+        "mean": 15.55,
+        "std": 0.23
+      }
+    }
+  },
+  "ai_cube_4phase": {
+    "runs": [
+      {
+        "mode": "ai_cube_4phase",
+        "seed": 11,
+        "total_benign_requests": 622,
+        "total_attack_requests": 854,
+        "q_series": [
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          35.29,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          96.77,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0
+        ],
+        "p95_series": [
+          69.75,
+          78.45,
+          78.0,
+          78.0,
+          1500.0,
+          243.25,
+          299.4,
+          369.75,
+          341.65,
+          130.7,
+          94.0,
+          94.0,
+          236.15,
+          242.0,
+          156.0,
+          156.75,
+          187.7,
+          125.0,
+          63.0,
+          63.0
+        ],
+        "summary": {
+          "Q_min_wave1_pct": 35.29,
+          "Q_min_wave2_pct": 96.77,
+          "Mean_latency_ms": 147.67,
+          "P95_latency_ms": 297.0,
+          "False_block_fpr_pct": 0.16,
+          "MTTD_s": 9.02,
+          "MTTR_wave1_s": 0,
+          "MTTR_wave2_s": 0,
+          "R_wave1_pct": 92.81,
+          "R_wave2_pct": 99.54,
+          "R_total_pct": 95.75,
+          "Delta_R_pct": 6.73
+        },
+        "ai_alert": {
+          "cube_cell": "Adapt - System - Technical",
+          "quarantined_vectors": 73,
+          "tau_star_updated": 0.5,
+          "learned_first_chunk_ms": 85.0,
+          "top_5_features": [
+            {
+              "feature": "req_rate",
+              "importance": 0.259,
+              "quarantine_mean": 2.95,
+              "benign_mean": 5.14
+            },
+            {
+              "feature": "slow_ratio",
+              "importance": 0.2444,
+              "quarantine_mean": 0.97,
+              "benign_mean": 0.0
+            },
+            {
+              "feature": "iat_mean_ms",
+              "importance": 0.2243,
+              "quarantine_mean": 387.64,
+              "benign_mean": 417.39
+            },
+            {
+              "feature": "concurrent_open",
+              "importance": 0.1539,
+              "quarantine_mean": 1.15,
+              "benign_mean": 0.71
+            },
+            {
+              "feature": "iat_std_ms",
+              "importance": 0.0564,
+              "quarantine_mean": 75.17,
+              "benign_mean": 57.54
+            }
+          ]
+        }
+      },
+      {
+        "mode": "ai_cube_4phase",
+        "seed": 22,
+        "total_benign_requests": 621,
+        "total_attack_requests": 867,
+        "q_series": [
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          94.44,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          96.43,
+          96.88,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0
+        ],
+        "p95_series": [
+          69.0,
+          62.0,
+          78.0,
+          78.4,
+          596.45,
+          281.6,
+          297.75,
+          277.25,
+          281.0,
+          88.5,
+          78.0,
+          109.0,
+          114.15,
+          194.75,
+          219.0,
+          146.7,
+          219.0,
+          125.0,
+          78.0,
+          94.0
+        ],
+        "summary": {
+          "Q_min_wave1_pct": 94.44,
+          "Q_min_wave2_pct": 96.88,
+          "Mean_latency_ms": 127.56,
+          "P95_latency_ms": 281.0,
+          "False_block_fpr_pct": 0.32,
+          "MTTD_s": 9.03,
+          "MTTR_wave1_s": 0,
+          "MTTR_wave2_s": 0,
+          "R_wave1_pct": 98.99,
+          "R_wave2_pct": 99.55,
+          "R_total_pct": 99.23,
+          "Delta_R_pct": 0.57
+        },
+        "ai_alert": {
+          "cube_cell": "Adapt - System - Technical",
+          "quarantined_vectors": 65,
+          "tau_star_updated": 0.5,
+          "learned_first_chunk_ms": 85.0,
+          "top_5_features": [
+            {
+              "feature": "slow_ratio",
+              "importance": 0.2727,
+              "quarantine_mean": 0.99,
+              "benign_mean": 0.0
+            },
+            {
+              "feature": "req_rate",
+              "importance": 0.2562,
+              "quarantine_mean": 2.57,
+              "benign_mean": 5.15
+            },
+            {
+              "feature": "iat_mean_ms",
+              "importance": 0.2087,
+              "quarantine_mean": 416.78,
+              "benign_mean": 419.81
+            },
+            {
+              "feature": "concurrent_open",
+              "importance": 0.1823,
+              "quarantine_mean": 1.11,
+              "benign_mean": 0.7
+            },
+            {
+              "feature": "iat_std_ms",
+              "importance": 0.0347,
+              "quarantine_mean": 70.55,
+              "benign_mean": 57.28
+            }
+          ]
+        }
+      },
+      {
+        "mode": "ai_cube_4phase",
+        "seed": 33,
+        "total_benign_requests": 620,
+        "total_attack_requests": 833,
+        "q_series": [
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          96.55,
+          100.0,
+          100.0
+        ],
+        "p95_series": [
+          63.0,
+          78.4,
+          63.0,
+          78.45,
+          393.3,
+          403.0,
+          344.0,
+          326.45,
+          356.8,
+          195.6,
+          94.0,
+          94.0,
+          100.0,
+          219.0,
+          157.0,
+          140.0,
+          211.8,
+          125.0,
+          94.0,
+          78.55
+        ],
+        "summary": {
+          "Q_min_wave1_pct": 100.0,
+          "Q_min_wave2_pct": 96.55,
+          "Mean_latency_ms": 130.07,
+          "P95_latency_ms": 320.5,
+          "False_block_fpr_pct": 0.16,
+          "MTTD_s": 9.06,
+          "MTTR_wave1_s": 0,
+          "MTTR_wave2_s": 0,
+          "R_wave1_pct": 100.0,
+          "R_wave2_pct": 99.51,
+          "R_total_pct": 99.78,
+          "Delta_R_pct": -0.49
+        },
+        "ai_alert": {
+          "cube_cell": "Adapt - System - Technical",
+          "quarantined_vectors": 95,
+          "tau_star_updated": 0.5,
+          "learned_first_chunk_ms": 85.0,
+          "top_5_features": [
+            {
+              "feature": "req_rate",
+              "importance": 0.2573,
+              "quarantine_mean": 3.82,
+              "benign_mean": 5.25
+            },
+            {
+              "feature": "iat_mean_ms",
+              "importance": 0.2313,
+              "quarantine_mean": 335.18,
+              "benign_mean": 415.95
+            },
+            {
+              "feature": "concurrent_open",
+              "importance": 0.2063,
+              "quarantine_mean": 1.2,
+              "benign_mean": 0.72
+            },
+            {
+              "feature": "slow_ratio",
+              "importance": 0.1837,
+              "quarantine_mean": 0.95,
+              "benign_mean": 0.0
+            },
+            {
+              "feature": "byte_rate",
+              "importance": 0.0729,
+              "quarantine_mean": 16.92,
+              "benign_mean": 2921.06
+            }
+          ]
+        }
+      }
+    ],
+    "q_mean": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      76.58,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      98.81,
+      97.88,
+      100.0,
+      100.0,
+      100.0,
+      98.85,
+      100.0,
+      100.0
+    ],
+    "q_std": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      29.28,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.68,
+      1.5,
+      0.0,
+      0.0,
+      0.0,
+      1.63,
+      0.0,
+      0.0
+    ],
+    "p95_mean": [
+      67.25,
+      72.95,
+      73.0,
+      78.28,
+      829.92,
+      309.28,
+      313.72,
+      324.48,
+      326.48,
+      138.27,
+      88.67,
+      99.0,
+      150.1,
+      218.58,
+      177.33,
+      147.82,
+      206.17,
+      125.0,
+      78.33,
+      78.52
+    ],
+    "p95_std": [
+      3.02,
+      7.74,
+      7.07,
+      0.2,
+      481.02,
+      68.09,
+      21.42,
+      37.79,
+      32.75,
+      44.05,
+      7.54,
+      7.07,
+      61.12,
+      19.29,
+      29.47,
+      6.88,
+      13.38,
+      0.0,
+      12.66,
+      12.66
+    ],
+    "summary": {
+      "Q_min_wave1_pct": {
+        "mean": 76.58,
+        "std": 29.28
+      },
+      "Q_min_wave2_pct": {
+        "mean": 96.73,
+        "std": 0.14
+      },
+      "Mean_latency_ms": {
+        "mean": 135.1,
+        "std": 8.95
+      },
+      "P95_latency_ms": {
+        "mean": 299.5,
+        "std": 16.22
+      },
+      "False_block_fpr_pct": {
+        "mean": 0.21,
+        "std": 0.08
+      },
+      "MTTD_s": {
+        "mean": 9.04,
+        "std": 0.02
+      },
+      "MTTR_wave1_s": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "MTTR_wave2_s": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "R_wave1_pct": {
+        "mean": 97.27,
+        "std": 3.18
+      },
+      "R_wave2_pct": {
+        "mean": 99.53,
+        "std": 0.02
+      },
+      "R_total_pct": {
+        "mean": 98.25,
+        "std": 1.78
+      },
+      "Delta_R_pct": {
+        "mean": 2.27,
+        "std": 3.18
+      }
+    }
+  }
+}

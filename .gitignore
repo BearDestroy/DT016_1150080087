@@ -1,0 +1,9 @@
+# Raw datasets (~1.19 GB) - download separately per README.md
+data_raw/*.csv
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local report file (submit .docx via Google Drive, not GitHub)
+docs/
